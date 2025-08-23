@@ -85,7 +85,7 @@ Wikipedia
 
 - The modular structure keeps face tracking separate but integrated.
 
-Logging both parking and face detection data creates tangible "smart" behavior,
+- Logging both parking and face detection data creates tangible "smart" behavior,
 
 ---
 

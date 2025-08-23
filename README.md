@@ -1,9 +1,9 @@
 # PROJECT-1 [SMART PARKING LOT]
-🚘 AI-Powered Smart Parking Lot with Face ID & Dynamic LED Guidance (C++)/
+##🚘 AI-Powered Smart Parking Lot with Face ID & Dynamic LED Guidance 
 
 🧠 "A futuristic C++ system that blends real-time face recognition, dynamic LED parking guidance, and efficient ticketing—all running from the terminal and webcam."
 
-🧩 Concept Summary
+##🧩 Concept Summary
 
 Goal: Build a smart parking system that not only detects and manages parking but also uses face recognition for secure vehicle entry, assigns specific spots using a simulated LED guidance system, and records logs + security events.
 
@@ -22,8 +22,7 @@ OpenCV + Haar or DNN-based detection
 Modular & extendable (e.g. cloud sync, license plate reading, etc.)
 
 
-💡 Key Creative Features
-Feature	Description
+💡 Advantages:
 
 👤 Face Recognition	Uses OpenCV Haar/DNN to detect and recognize known users
 

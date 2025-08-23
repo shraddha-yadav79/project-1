@@ -13,9 +13,9 @@ Goal: Build a smart parking system that not only detects and manages parking but
 
 ## 🚀 Highlights:
 
-Real-time Face Recognition for vehicle owner authentication
+-Real-time Face Recognition for vehicle owner authentication
 
-LED-style visual parking guidance system
+-LED-style visual parking guidance system
 
 Realistic parking spot reservation + release
 
@@ -83,11 +83,11 @@ Wikipedia
 
 The MIT License is permissive and compatible.
 
----
-
 The modular structure keeps face tracking separate but integrated.
 
-Logging both parking and face detection data creates tangible "smart" behavior.
+Logging both parking and face detection data creates tangible "smart" behavior,
+
+---
 
 
 

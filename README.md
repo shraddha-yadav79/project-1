@@ -28,7 +28,7 @@ Modular & extendable (e.g. cloud sync, license plate reading, etc.)
 ---
 
 
-##💡 Advantages:
+## 💡 Advantages:
 
 👤 Face Recognition	Uses OpenCV Haar/DNN to detect and recognize known users
 
@@ -45,7 +45,7 @@ Modular & extendable (e.g. cloud sync, license plate reading, etc.)
 ---
 
 
-##🎯 Objective:
+## 🎯 Objective:
 
 Design and simulate a smart parking lot system in C++ that:
 
@@ -61,7 +61,7 @@ Maintains historical logs
 
 ---
 
-##🚀Project Features: Smart Parking + Face Tracking
+## 🚀Project Features: Smart Parking + Face Tracking
 
 Smart Parking System (as before): vehicle types (Car/Bike/Truck), ticketing, logging, fee calculation.
 
@@ -75,7 +75,7 @@ Optionally log face events (e.g., detected driver’s timestamp).
 
 ---
 
-##🧠Why This Approach Works:
+## 🧠Why This Approach Works:
 
 OpenCV is powerful, cross-platform, and Apache‑2.0 licensed—ideal for real-time face tracking 
 Wikipedia

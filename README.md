@@ -9,7 +9,9 @@
 
 Goal: Build a smart parking system that not only detects and manages parking but also uses face recognition for secure vehicle entry, assigns specific spots using a simulated LED guidance system, and records logs + security events.
 
-🚀 Highlights:
+---
+
+## 🚀 Highlights:
 
 Real-time Face Recognition for vehicle owner authentication
 
@@ -23,8 +25,10 @@ OpenCV + Haar or DNN-based detection
 
 Modular & extendable (e.g. cloud sync, license plate reading, etc.)
 
+---
 
-💡 Advantages:
+
+##💡 Advantages:
 
 👤 Face Recognition	Uses OpenCV Haar/DNN to detect and recognize known users
 
@@ -38,7 +42,10 @@ Modular & extendable (e.g. cloud sync, license plate reading, etc.)
 
 🧠 AI-ready	Easily extendable to ML-based identity/auth
 
-🎯 Objective:
+---
+
+
+##🎯 Objective:
 
 Design and simulate a smart parking lot system in C++ that:
 
@@ -52,7 +59,9 @@ Calculates parking fees
 
 Maintains historical logs
 
-🚀Project Features: Smart Parking + Face Tracking
+---
+
+##🚀Project Features: Smart Parking + Face Tracking
 
 Smart Parking System (as before): vehicle types (Car/Bike/Truck), ticketing, logging, fee calculation.
 
@@ -64,13 +73,17 @@ Use OpenCV’s face detection (e.g., Haar cascades or DNN like YuNet) for real-t
 
 Optionally log face events (e.g., detected driver’s timestamp).
 
-🧠Why This Approach Works:
+---
+
+##🧠Why This Approach Works:
 
 OpenCV is powerful, cross-platform, and Apache‑2.0 licensed—ideal for real-time face tracking 
 Wikipedia
 .
 
 The MIT License is permissive and compatible.
+
+---
 
 The modular structure keeps face tracking separate but integrated.
 

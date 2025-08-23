@@ -13,7 +13,7 @@ Goal: Build a smart parking system that not only detects and manages parking but
 
 ## 🚀 Highlights:
 
--Real-time Face Recognition for vehicle owner authentication
+- Real-time Face Recognition for vehicle owner authentication
 
 -LED-style visual parking guidance system
 

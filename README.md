@@ -1,4 +1,4 @@
-# PROJECT-1 [SMART PARKING LOT]
+# [SMART PARKING LOT]
 ## 🚘 AI-Powered Smart Parking Lot with Face ID & Dynamic LED Guidance 
 
 🧠 "A futuristic  system that blends real-time face recognition, dynamic LED parking guidance, and efficient ticketing—all running from the terminal and webcam."
